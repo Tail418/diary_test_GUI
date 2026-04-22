@@ -1,6 +1,6 @@
-# 나의 간단 일기장 (Diary Test GUI)
-
-Python의 `tkinter` 라이브러리를 사용한 간단한 GUI 일기장 애플리케이션입니다.
+# 간단 일기장 GUI Test
+ 
+Python의 `tkinter` 라이브러리를 사용한 간단한 GUI 일기장 애플리케이션
 
 ## 주요 기능
 
